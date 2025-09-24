@@ -1,0 +1,21 @@
+body {
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.light-mode {
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+body.dark-mode {
+  background-color: #212529;
+  color: #f8f9fa;
+}
+
+.navbar-light-mode {
+  background-color: #e3f2fd;
+}
+
+.navbar-dark-mode {
+  background-color: #343a40;
+}
